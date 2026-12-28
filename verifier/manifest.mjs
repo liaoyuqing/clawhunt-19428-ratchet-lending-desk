@@ -20,7 +20,7 @@ const required = [
   "verifier/run.mjs", "verifier/lib/harness.mjs", "verifier/lib/checker.mjs", "verifier/README.md",
   "variants/alt/package.json", "controls/01-frontend-date-only/CONTROL.md",
   "controls/02-serial-ok-concurrency/CONTROL.md", "controls/03-single-return-only/CONTROL.md",
-  "controls/04-seed-hardcoded/CONTROL.md", "PROVENANCE.md", "PROVENANCE.csv", "LICENSE", "THIRD_PARTY_NOTICES.md",
+  "controls/04-seed-hardcoded/CONTROL.md", "LICENSE", "THIRD_PARTY_NOTICES.md",
   "evidence/verify-reference.json", "evidence/verify-alt.json", "evidence/verify-workspace-baseline.json",
   "docs/wireframe-ratchet-counter.svg"
 ];

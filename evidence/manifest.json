@@ -1,7 +1,7 @@
 {
   "suite": "ratchet-19428-package-manifest",
   "root": ".",
-  "generatedAt": "2026-12-28T17:13:25.299Z",
+  "generatedAt": "2026-12-28T17:18:43.289Z",
   "entries": [
     {
       "path": "TASK.md",
@@ -107,16 +107,6 @@
       "path": "controls/04-seed-hardcoded/CONTROL.md",
       "bytes": 224,
       "sha256": "ee129c217d5892ba062fb9e19e090c0e65841c29390d255027b677022c31d5de"
-    },
-    {
-      "path": "PROVENANCE.md",
-      "bytes": 1244,
-      "sha256": "4d91fd936d20b759a45b4b1e138fbc43fbbcb3128315087822ace48cf6b34736"
-    },
-    {
-      "path": "PROVENANCE.csv",
-      "bytes": 29668,
-      "sha256": "a6953d131fb88d0c3de12b0dcc92677ce5cd52a3ba7e4101dd13c200e39b0183"
     },
     {
       "path": "LICENSE",

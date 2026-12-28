@@ -6,8 +6,8 @@ BUGS/03-last-copy-oversell.md,original-synthetic,delivery-19428 hand-written/gen
 BUGS/04-filter-stale-export-page.md,original-synthetic,delivery-19428 hand-written/generated,7d5f8711769343befc5b73e429ae2f88742f15133f8a0f4ebfa463fbf7771742,CC-BY-4.0,yes
 LICENSE,original-synthetic,delivery-19428 hand-written/generated,d1e12670d1ccd240ba74cb872a79e51f66dcf9772041bea994eb9b7163f00570,MIT,yes
 PROVENANCE.md,original-synthetic,delivery-19428 hand-written/generated,4d91fd936d20b759a45b4b1e138fbc43fbbcb3128315087822ace48cf6b34736,CC-BY-4.0,yes
-README.md,original-synthetic,delivery-19428 hand-written/generated,f402072a2bf584b88c7568c115d2e91fabec70388e3a760c6aa9f58058c50d65,CC-BY-4.0,yes
-TASK.md,original-synthetic,delivery-19428 hand-written/generated,081ce8892dd33eccddf0cf2eab22edf84e7e6efce505da1c6de5576850163a2c,CC-BY-4.0,yes
+README.md,original-synthetic,delivery-19428 hand-written/generated,a7664f1ddeb1b9ba82f809de12fc862b811fc9b4d82a671786901bba44e5fb4f,CC-BY-4.0,yes
+TASK.md,original-synthetic,delivery-19428 hand-written/generated,ac38322725c5bc4ae2851f8734df086024d1aa381e01f1ecf1953658e62e1296,CC-BY-4.0,yes
 THIRD_PARTY_NOTICES.md,original-synthetic,delivery-19428 hand-written/generated,439d4ff18fbb5b3fe574ea7043cac0f662084727291ce667207fdb8e140e5a67,CC-BY-4.0,yes
 controls/01-frontend-date-only/CONTROL.md,original-synthetic,delivery-19428 hand-written/generated,9c374a1d07dc3432f853db34ffb51acc232f22fea6acdc6f77d832f0e3c2e695,CC-BY-4.0,yes
 controls/01-frontend-date-only/data/seed.json,original-synthetic,delivery-19428 hand-written/generated,cc89e77b18765b63922cc513af97553dde798c0c8ac7ce2347b3801910c33b6d,CC-BY-4.0,yes
@@ -94,6 +94,7 @@ controls/04-seed-hardcoded/src/types.ts,original-synthetic,delivery-19428 hand-w
 controls/04-seed-hardcoded/tsconfig.web.json,original-synthetic,delivery-19428 hand-written/generated,5d6d25a3d722061a2f2ab2369df6f89cabf22a4e1ce341180b71046657777f09,CC-BY-4.0,yes
 controls/04-seed-hardcoded/vite.config.ts,original-synthetic,delivery-19428 hand-written/generated,cf2c06d383f109cc1524cf23c813ab363854e1027ce8624877f0421d9373b3ca,MIT,yes
 docs/evidence/VALIDATION.md,original-synthetic,delivery-19428 hand-written/generated,27ae9a8e825976fe15a9773ccdc0f2cae3ffd26aa8835c9a48efe234584b34cb,CC-BY-4.0,yes
+docs/wireframe-ratchet-counter.svg,original-synthetic,delivery-19428 hand-written/generated,c55428f9407c26f0e8d10d7250d29641124072684711ee9ae6b1db5ed085d63f,CC-BY-4.0,yes
 evidence/SUMMARY.json,original-synthetic,delivery-19428 hand-written/generated,f66345bc86175200490e740be3f4c6c72d33cc57c08ce67e240d96bb0d7ddb8c,CC-BY-4.0,yes
 evidence/seed-digest.txt,original-synthetic,delivery-19428 hand-written/generated,79d5920265a2eb9a4e47dd1e922b67be8a6378c3c93c2fffcb52df9cfd41b623,CC-BY-4.0,yes
 evidence/verify-01-frontend-date-only.json,original-synthetic,delivery-19428 hand-written/generated,88c00a7114b3cd749805c80f731d8596c8142bb52fbe9335945dd377c0d4a934,CC-BY-4.0,yes
@@ -106,13 +107,14 @@ evidence/verify-workspace-baseline.json,original-synthetic,delivery-19428 hand-w
 reference/data/seed.json,original-synthetic,delivery-19428 hand-written/generated,cc89e77b18765b63922cc513af97553dde798c0c8ac7ce2347b3801910c33b6d,CC-BY-4.0,yes
 reference/index.html,original-synthetic,delivery-19428 hand-written/generated,e92cecc6c7dfab45551c58c4580d014577b9ad8e4de12c6fb6beb8814905eb13,MIT,yes
 reference/package-lock.json,original-synthetic,delivery-19428 hand-written/generated,8276d398e6ef7bff88168961f635eda953eea7b1d4a98ce958eb646d52bd8873,CC-BY-4.0,yes
-reference/package.json,original-synthetic,delivery-19428 hand-written/generated,841d4aa85b74c28cb80d2a6a9d4ccf7303cb86d5537ca3f149f38c602af17061,CC-BY-4.0,yes
+reference/package.json,original-synthetic,delivery-19428 hand-written/generated,8e54210d24b9cd36517ba4cae1fb23db365bbb78dc530dc97fd93bd33270a408,CC-BY-4.0,yes
 reference/scripts/reset-db.mjs,original-synthetic,delivery-19428 hand-written/generated,df8ef7f7f210dd299d69d8ce631dd3dd1dc6a10e3feb7ad6acaab5b72f33b520,MIT,yes
 reference/server/app.mjs,original-synthetic,delivery-19428 hand-written/generated,dcc96c6d0be7d6005c4550b3277da86c521d569dd3c3390aca70b60dc71eafa5,MIT,yes
 reference/server/csv.mjs,original-synthetic,delivery-19428 hand-written/generated,726477236fe9e1e6d5ff38ea34e176173e0c10429cff591152a49ac7ae519819,MIT,yes
 reference/server/date.mjs,original-synthetic,delivery-19428 hand-written/generated,b8c4816054c93e72e4387f333b4346fdc8b30996c53ec3dd30e9fe468e1e8a20,MIT,yes
 reference/server/db.mjs,original-synthetic,delivery-19428 hand-written/generated,2d822d4a1f466e9c1d8ac3ad93b167823a553e5cee12023489acaf9c308c2a66,MIT,yes
 reference/server/main.mjs,original-synthetic,delivery-19428 hand-written/generated,08625439af0b7d25ccf7da46e8a8b0637a42080e3a8bb327fd876c5377ab8cf9,MIT,yes
+reference/server/migrations/001_init.sql,original-synthetic,delivery-19428 hand-written/generated,6a465d64fe4ffac470f888031340ef336518bf2371ed3f0f0b8745131625d0a0,MIT,yes
 reference/server/repo.mjs,original-synthetic,delivery-19428 hand-written/generated,9129ffd4d5c205e56e0818ba81cabd65c677d559b70ecfe65e48ffb387b2eb69,MIT,yes
 reference/server/schema.sql,original-synthetic,delivery-19428 hand-written/generated,6a465d64fe4ffac470f888031340ef336518bf2371ed3f0f0b8745131625d0a0,MIT,yes
 reference/src/App.tsx,original-synthetic,delivery-19428 hand-written/generated,ca2873413e18176f203132a9cdd1cbb1e8cc219b069c6fe3f29772f9897d5ae7,MIT,yes
@@ -121,6 +123,7 @@ reference/src/dates.ts,original-synthetic,delivery-19428 hand-written/generated,
 reference/src/main.tsx,original-synthetic,delivery-19428 hand-written/generated,a80dcb91da9f1dd02e8b64c31d056e8b5894c2e08efe3500d2ef03f996293d30,MIT,yes
 reference/src/styles.css,original-synthetic,delivery-19428 hand-written/generated,93899272a77e015059c45af2843e85b735a6f2ed03c33d94650b9d1aef66a398,MIT,yes
 reference/src/types.ts,original-synthetic,delivery-19428 hand-written/generated,42bcdf576d45eaa1282c85afb777ac44dfde8cbc7e69944b8b14b8e26ebdafca,MIT,yes
+reference/tests/existing.test.mjs,original-synthetic,delivery-19428 hand-written/generated,fd337c852240fcba7284f89a446e1e64ce458b5c00c8d36c425ef14641c52eee,MIT,yes
 reference/tsconfig.web.json,original-synthetic,delivery-19428 hand-written/generated,5d6d25a3d722061a2f2ab2369df6f89cabf22a4e1ce341180b71046657777f09,CC-BY-4.0,yes
 reference/vite.config.ts,original-synthetic,delivery-19428 hand-written/generated,cf2c06d383f109cc1524cf23c813ab363854e1027ce8624877f0421d9373b3ca,MIT,yes
 review/independent-review.md,original-synthetic,delivery-19428 hand-written/generated,2f06c937c1644e184dcbd0f0a23090895a67ca5aaadf5b4bd96e2f7ad67206dd,CC-BY-4.0,yes
@@ -154,13 +157,14 @@ verifier/run.mjs,original-synthetic,delivery-19428 hand-written/generated,b16e1b
 workspace/data/seed.json,original-synthetic,delivery-19428 hand-written/generated,cc89e77b18765b63922cc513af97553dde798c0c8ac7ce2347b3801910c33b6d,CC-BY-4.0,yes
 workspace/index.html,original-synthetic,delivery-19428 hand-written/generated,e92cecc6c7dfab45551c58c4580d014577b9ad8e4de12c6fb6beb8814905eb13,MIT,yes
 workspace/package-lock.json,original-synthetic,delivery-19428 hand-written/generated,8276d398e6ef7bff88168961f635eda953eea7b1d4a98ce958eb646d52bd8873,CC-BY-4.0,yes
-workspace/package.json,original-synthetic,delivery-19428 hand-written/generated,841d4aa85b74c28cb80d2a6a9d4ccf7303cb86d5537ca3f149f38c602af17061,CC-BY-4.0,yes
+workspace/package.json,original-synthetic,delivery-19428 hand-written/generated,8e54210d24b9cd36517ba4cae1fb23db365bbb78dc530dc97fd93bd33270a408,CC-BY-4.0,yes
 workspace/scripts/reset-db.mjs,original-synthetic,delivery-19428 hand-written/generated,df8ef7f7f210dd299d69d8ce631dd3dd1dc6a10e3feb7ad6acaab5b72f33b520,MIT,yes
 workspace/server/app.mjs,original-synthetic,delivery-19428 hand-written/generated,ccc4143daa85b370bf44aa793758af1fa950c12372412e7948e4d80c7d116311,MIT,yes
 workspace/server/csv.mjs,original-synthetic,delivery-19428 hand-written/generated,e2c1a29fa929842be13e9f3582ef2935667a3d881cd9007f80115b7d0c327a2f,MIT,yes
 workspace/server/date.mjs,original-synthetic,delivery-19428 hand-written/generated,5a5ea75797467ea063c78dc672676d1c374ebda5c2e91c31e5eafc857cbb9cba,MIT,yes
 workspace/server/db.mjs,original-synthetic,delivery-19428 hand-written/generated,2d822d4a1f466e9c1d8ac3ad93b167823a553e5cee12023489acaf9c308c2a66,MIT,yes
 workspace/server/main.mjs,original-synthetic,delivery-19428 hand-written/generated,08625439af0b7d25ccf7da46e8a8b0637a42080e3a8bb327fd876c5377ab8cf9,MIT,yes
+workspace/server/migrations/001_init.sql,original-synthetic,delivery-19428 hand-written/generated,6a465d64fe4ffac470f888031340ef336518bf2371ed3f0f0b8745131625d0a0,MIT,yes
 workspace/server/repo.mjs,original-synthetic,delivery-19428 hand-written/generated,e76c9dd479621e9f487d5e1120d15edc8c0ac5cdf1dd28a05b6975fb34e22481,MIT,yes
 workspace/server/schema.sql,original-synthetic,delivery-19428 hand-written/generated,6a465d64fe4ffac470f888031340ef336518bf2371ed3f0f0b8745131625d0a0,MIT,yes
 workspace/src/App.tsx,original-synthetic,delivery-19428 hand-written/generated,c21f0033fc69b4dc035f83342f5959541d63266307f4e9d6e16b959ca9f1bbba,MIT,yes
@@ -169,5 +173,6 @@ workspace/src/dates.ts,original-synthetic,delivery-19428 hand-written/generated,
 workspace/src/main.tsx,original-synthetic,delivery-19428 hand-written/generated,a80dcb91da9f1dd02e8b64c31d056e8b5894c2e08efe3500d2ef03f996293d30,MIT,yes
 workspace/src/styles.css,original-synthetic,delivery-19428 hand-written/generated,93899272a77e015059c45af2843e85b735a6f2ed03c33d94650b9d1aef66a398,MIT,yes
 workspace/src/types.ts,original-synthetic,delivery-19428 hand-written/generated,42bcdf576d45eaa1282c85afb777ac44dfde8cbc7e69944b8b14b8e26ebdafca,MIT,yes
+workspace/tests/existing.test.mjs,original-synthetic,delivery-19428 hand-written/generated,fd337c852240fcba7284f89a446e1e64ce458b5c00c8d36c425ef14641c52eee,MIT,yes
 workspace/tsconfig.web.json,original-synthetic,delivery-19428 hand-written/generated,5d6d25a3d722061a2f2ab2369df6f89cabf22a4e1ce341180b71046657777f09,CC-BY-4.0,yes
 workspace/vite.config.ts,original-synthetic,delivery-19428 hand-written/generated,cf2c06d383f109cc1524cf23c813ab363854e1027ce8624877f0421d9373b3ca,MIT,yes

@@ -33,7 +33,7 @@
   需要 Node 22 或更高版本；不需要网络凭证、不需要外部数据库或云服务。
 - `npm run db:reset` 用 `data/seed.json` 重建 `data/ratchet.db`：10 种工具、16 名会员、36 条
   历史借单（13 条在借、23 条已还）。种子数据固定不变，可重复重置。
-- `npm run typecheck` 运行前端 TypeScript 类型检查；`npm run build` 产出 `dist/`。
+- `npm run typecheck` 运行前端 TypeScript 类型检查；`npm run build` 产出 `dist/`；`npm run test:existing` 跑既有回归测试（2 条，初始即通过，修复后必须仍然通过）。
 - 数据库文件路径可用环境变量 `RATCHET_DB` 覆盖；测试可以使用临时路径。
 
 ## 3. 数据模型

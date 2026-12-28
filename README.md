@@ -15,6 +15,7 @@
 | `variants/alt/` | 另一种正确实现（SQLite 触发器 + 追加流水） |
 | `controls/01-04/` | 四个不完整/规避实现（必须被 verifier 判败） |
 | `evidence/` | 原始实跑报告（JSON）与摘要 |
+| `docs/wireframe-ratchet-counter.svg` | 原创柜台线框（界面线框） |
 | `PROVENANCE.md` | 来源与授权说明 |
 | `THIRD_PARTY_NOTICES.md` | 第三方依赖许可证清单 |
 | `LICENSE` | 本仓库自有内容许可（代码 MIT，文档与数据 CC BY 4.0） |

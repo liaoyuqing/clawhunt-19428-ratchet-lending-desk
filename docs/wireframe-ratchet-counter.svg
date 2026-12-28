@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-label="棘轮工具馆 RATCHET 借还台柜台线框">
+  <rect width="960" height="640" fill="#f7f4ea"/>
+  <rect x="20" y="20" width="920" height="60" rx="6" fill="#fffdf7" stroke="#8a8a7a"/>
+  <text x="40" y="58" font-size="22" font-family="sans-serif">棘轮工具馆 RATCHET · 借还台（柜台线框）</text>
+  <rect x="20" y="95" width="920" height="70" rx="6" fill="#fffdf7" stroke="#8a8a7a"/>
+  <text x="40" y="135" font-size="14">筛选：状态[全部 ▾]  搜索[____________]  每页[20 ▾]        [导出当前筛选 CSV]</text>
+  <rect x="20" y="180" width="920" height="360" rx="6" fill="#fff"/>
+  <line x1="20" y1="222" x2="940" y2="222" stroke="#888"/>
+  <text x="40" y="210" font-size="14">借单号 | 工具 | 会员 | 借出日期 | 到期日 | 归还日期 | 状态 | 操作</text>
+  <text x="40" y="250" font-size="13">L-2026-0001 | "快脱"棘轮螺丝刀套装, 24 件 | 城南书屋工坊 | 2026-09-25 | 2026-09-27 | 2026-09-27 | 已还 | —</text>
+  <text x="40" y="282" font-size="13">L-2026-0021 | ... | ... | 2026-09-30 | 2026-10-01 | — | 在借 | [归还]</text>
+  <text x="40" y="500" font-size="12">…（表格每页 20 行，底部：[第一页] [下一页]）</text>
+  <rect x="20" y="555" width="920" height="65" rx="6" fill="#fffdf7" stroke="#8a8a7a"/>
+  <text x="40" y="590" font-size="13">新建借单：工具[▾] 会员[▾] 借出日期[____-__-__] 到期日[____-__-__] [创建借单]  错误提示贴近字段</text>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "name": "ratchet-19428-verifier",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent black-box verifier for the RATCHET lending desk task",
+  "dependencies": {
+    "playwright-core": "1.49.1"
+  }
+}

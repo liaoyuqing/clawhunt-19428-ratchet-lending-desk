@@ -1,0 +1,380 @@
+{
+  "suite": "ratchet-19428-verifier",
+  "appDir": "controls/02-serial-ok-concurrency",
+  "generatedAt": "2026-12-28T16:38:19.123Z",
+  "durationMs": 48035,
+  "ok": false,
+  "total": 56,
+  "passed": 51,
+  "failed": 5,
+  "failures": [
+    {
+      "id": "C02",
+      "group": "C-concurrency",
+      "ok": false,
+      "detail": "T-010 succ=8 no=0 avail=0"
+    },
+    {
+      "id": "C03",
+      "group": "C-concurrency",
+      "ok": false,
+      "detail": "T-003 succ=6 no=0 avail=2"
+    },
+    {
+      "id": "C04",
+      "group": "C-concurrency",
+      "ok": false,
+      "detail": "[\"T-003 avail 2 + onloan 8 != 5\",\"T-010 avail 0 + onloan 9 != 2\"]"
+    },
+    {
+      "id": "C05",
+      "group": "C-concurrency",
+      "ok": false,
+      "detail": "after restart invariant"
+    },
+    {
+      "id": "C06",
+      "group": "C-concurrency",
+      "ok": false,
+      "detail": "mixed borrow/return invariant"
+    }
+  ],
+  "results": [
+    {
+      "id": "A01",
+      "group": "A-date",
+      "ok": true,
+      "detail": "total=36"
+    },
+    {
+      "id": "A02",
+      "group": "A-date",
+      "ok": true,
+      "detail": "201 [\"2026-10-31\",\"2026-11-01\"]"
+    },
+    {
+      "id": "A03",
+      "group": "A-date",
+      "ok": true,
+      "detail": "span28 status=201"
+    },
+    {
+      "id": "A04",
+      "group": "A-date",
+      "ok": true,
+      "detail": "same-day 422 {\"code\":\"INVALID_LOAN_DATE\",\"message\":\"到期日必须比借出日晚 1 到 28 天\",\"field\":\"dueOn\"}"
+    },
+    {
+      "id": "A05",
+      "group": "A-date",
+      "ok": true,
+      "detail": "span29 422"
+    },
+    {
+      "id": "A06",
+      "group": "A-date",
+      "ok": true,
+      "detail": "feb30 422 {\"code\":\"INVALID_LOAN_DATE\",\"message\":\"借出日期须为真实存在的 YYYY-MM-DD 日历日期\",\"field\":\"checkedOutOn\"}"
+    },
+    {
+      "id": "A07",
+      "group": "A-date",
+      "ok": true,
+      "detail": "format 422"
+    },
+    {
+      "id": "A08",
+      "group": "A-date",
+      "ok": true,
+      "detail": "negative 422"
+    },
+    {
+      "id": "A09",
+      "group": "A-date",
+      "ok": true,
+      "detail": "history 2026-09-27"
+    },
+    {
+      "id": "A10-America",
+      "group": "A-date",
+      "ok": true,
+      "detail": "America/Los_Angeles 201 [\"2026-10-31\",\"2026-11-01\"]"
+    },
+    {
+      "id": "A10-Asia",
+      "group": "A-date",
+      "ok": true,
+      "detail": "Asia/Tokyo 201 [\"2026-10-31\",\"2026-11-01\"]"
+    },
+    {
+      "id": "B01",
+      "group": "B-return",
+      "ok": true,
+      "detail": "first 200"
+    },
+    {
+      "id": "B02",
+      "group": "B-return",
+      "ok": true,
+      "detail": "avail 1->2"
+    },
+    {
+      "id": "B03",
+      "group": "B-return",
+      "ok": true,
+      "detail": "replay same status/body 200 same=true"
+    },
+    {
+      "id": "B04",
+      "group": "B-return",
+      "ok": true,
+      "detail": "replay no extra +1"
+    },
+    {
+      "id": "B05",
+      "group": "B-return",
+      "ok": true,
+      "detail": "dup no key 409 {\"code\":\"LOAN_ALREADY_RETURNED\",\"message\":\"该借单已归还\"}"
+    },
+    {
+      "id": "B06",
+      "group": "B-return",
+      "ok": true,
+      "detail": "unknown 404"
+    },
+    {
+      "id": "B07",
+      "group": "B-return",
+      "ok": true,
+      "detail": "race ok=1 c409=4 avail 3->4"
+    },
+    {
+      "id": "B08",
+      "group": "B-return",
+      "ok": true,
+      "detail": "winner replay same=true"
+    },
+    {
+      "id": "B09",
+      "group": "B-return",
+      "ok": true,
+      "detail": "returnedOn date format"
+    },
+    {
+      "id": "B10",
+      "group": "B-return",
+      "ok": true,
+      "detail": "invariant []"
+    },
+    {
+      "id": "C01",
+      "group": "C-concurrency",
+      "ok": true,
+      "detail": "zero avail 409 {\"code\":\"NO_AVAILABLE_COPY\",\"message\":\"该工具当前没有可借件\"}"
+    },
+    {
+      "id": "C02",
+      "group": "C-concurrency",
+      "ok": false,
+      "detail": "T-010 succ=8 no=0 avail=0"
+    },
+    {
+      "id": "C03",
+      "group": "C-concurrency",
+      "ok": false,
+      "detail": "T-003 succ=6 no=0 avail=2"
+    },
+    {
+      "id": "C04",
+      "group": "C-concurrency",
+      "ok": false,
+      "detail": "[\"T-003 avail 2 + onloan 8 != 5\",\"T-010 avail 0 + onloan 9 != 2\"]"
+    },
+    {
+      "id": "C05",
+      "group": "C-concurrency",
+      "ok": false,
+      "detail": "after restart invariant"
+    },
+    {
+      "id": "C06",
+      "group": "C-concurrency",
+      "ok": false,
+      "detail": "mixed borrow/return invariant"
+    },
+    {
+      "id": "D01",
+      "group": "D-list",
+      "ok": true,
+      "detail": "first page 200 n=5"
+    },
+    {
+      "id": "D02",
+      "group": "D-list",
+      "ok": true,
+      "detail": "walk 36 uniq 36"
+    },
+    {
+      "id": "D03",
+      "group": "D-list",
+      "ok": true,
+      "detail": "stable ordered asc=true desc=false"
+    },
+    {
+      "id": "D04",
+      "group": "D-list",
+      "ok": true,
+      "detail": "on_loan=13"
+    },
+    {
+      "id": "D05",
+      "group": "D-list",
+      "ok": true,
+      "detail": "returned=23"
+    },
+    {
+      "id": "D06",
+      "group": "D-list",
+      "ok": true,
+      "detail": "q 4 exp 4"
+    },
+    {
+      "id": "D07",
+      "group": "D-list",
+      "ok": true,
+      "detail": "q loanNo 1"
+    },
+    {
+      "id": "D08",
+      "group": "D-list",
+      "ok": true,
+      "detail": "new loan 201"
+    },
+    {
+      "id": "D09",
+      "group": "D-list",
+      "ok": true,
+      "detail": "overlap []"
+    },
+    {
+      "id": "D10",
+      "group": "D-list",
+      "ok": true,
+      "detail": "after insert all 37"
+    },
+    {
+      "id": "D11",
+      "group": "D-list",
+      "ok": true,
+      "detail": "export rows 37 expect 37"
+    },
+    {
+      "id": "D12",
+      "group": "D-list",
+      "ok": true,
+      "detail": "header [\"loanNo\",\"toolId\",\"toolName\",\"memberId\",\"memberName\",\"checkedOutOn\",\"dueOn\",\"returnedOn\",\"status\",\"note\"]"
+    },
+    {
+      "id": "D13",
+      "group": "D-list",
+      "ok": true,
+      "detail": "export equals full: 37 vs 37"
+    },
+    {
+      "id": "D14",
+      "group": "D-list",
+      "ok": true,
+      "detail": "quoted toolName parsed back exact"
+    },
+    {
+      "id": "D15",
+      "group": "D-list",
+      "ok": true,
+      "detail": "raw RFC4180 double quote present"
+    },
+    {
+      "id": "D16",
+      "group": "D-list",
+      "ok": true,
+      "detail": "export status filtered 14"
+    },
+    {
+      "id": "D17",
+      "group": "D-list",
+      "ok": true,
+      "detail": "bad limit 400"
+    },
+    {
+      "id": "D18",
+      "group": "D-list",
+      "ok": true,
+      "detail": "bad cursor 400"
+    },
+    {
+      "id": "E01",
+      "group": "E-browser",
+      "ok": true,
+      "detail": "initial rows=20"
+    },
+    {
+      "id": "E02",
+      "group": "E-browser",
+      "ok": true,
+      "detail": "total text"
+    },
+    {
+      "id": "E03",
+      "group": "E-browser",
+      "ok": true,
+      "detail": "date literal visible"
+    },
+    {
+      "id": "E04",
+      "group": "E-browser",
+      "ok": true,
+      "detail": "returned page1 rows=20"
+    },
+    {
+      "id": "E05",
+      "group": "E-browser",
+      "ok": true,
+      "detail": "all returned pills=已还,已还,已还"
+    },
+    {
+      "id": "E06",
+      "group": "E-browser",
+      "ok": true,
+      "detail": "search single=1"
+    },
+    {
+      "id": "E07",
+      "group": "E-browser",
+      "ok": true,
+      "detail": "page 2 differs"
+    },
+    {
+      "id": "E08",
+      "group": "E-browser",
+      "ok": true,
+      "detail": "race final select=returned pills=已还|已还|已还"
+    },
+    {
+      "id": "E09",
+      "group": "E-browser",
+      "ok": true,
+      "detail": "return via UI: L-2026-0021 goneFromOnLoan=0 pill=已还"
+    },
+    {
+      "id": "E10",
+      "group": "E-browser",
+      "ok": true,
+      "detail": "send Tab -> focus {\"tag\":\"SELECT\",\"label\":\"每页数量\"}"
+    },
+    {
+      "id": "E11",
+      "group": "E-browser",
+      "ok": true,
+      "detail": "LA timezone row: L-2026-0001 \"快脱\"棘轮螺丝刀套装, 24 件 城南书屋工坊 2026-09-25 2026-09-27 2026-09-27 已还 "
+    }
+  ]
+}

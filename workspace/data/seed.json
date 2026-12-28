@@ -1,0 +1,566 @@
+{
+  "version": "ratchet-19428-v1",
+  "generatedBy": "delivery-19428 original synthetic seed",
+  "tools": [
+    {
+      "id": "T-001",
+      "name": "扭力扳手 3/8\" 棘轮型, 250mm",
+      "category": "扭力工具",
+      "location": "A-01-1",
+      "totalCopies": 4,
+      "availableCopies": 4
+    },
+    {
+      "id": "T-002",
+      "name": "\"快脱\"棘轮螺丝刀套装, 24 件",
+      "category": "螺丝刀",
+      "location": "A-01-2",
+      "totalCopies": 3,
+      "availableCopies": 1
+    },
+    {
+      "id": "T-003",
+      "name": "棘轮扳手 10mm, 弯头",
+      "category": "扳手",
+      "location": "A-02-1",
+      "totalCopies": 5,
+      "availableCopies": 3
+    },
+    {
+      "id": "T-004",
+      "name": "套筒组套 1/2\", 18 件",
+      "category": "套筒",
+      "location": "A-02-2",
+      "totalCopies": 2,
+      "availableCopies": 0
+    },
+    {
+      "id": "T-005",
+      "name": "棘轮拉紧器 5m, 双钩",
+      "category": "拉紧器",
+      "location": "B-01-1",
+      "totalCopies": 3,
+      "availableCopies": 1
+    },
+    {
+      "id": "T-006",
+      "name": "手动棘轮压线钳 0.5–6mm²",
+      "category": "钳类",
+      "location": "B-01-2",
+      "totalCopies": 4,
+      "availableCopies": 4
+    },
+    {
+      "id": "T-007",
+      "name": "棘轮割管器 3–35mm",
+      "category": "管类",
+      "location": "B-02-1",
+      "totalCopies": 2,
+      "availableCopies": 0
+    },
+    {
+      "id": "T-008",
+      "name": "棘轮开孔器 12–52mm, 十六件",
+      "category": "开孔",
+      "location": "B-02-2",
+      "totalCopies": 1,
+      "availableCopies": 0
+    },
+    {
+      "id": "T-009",
+      "name": "棘轮拨线钳 2.5mm², \"省力型\"",
+      "category": "钳类",
+      "location": "C-01-1",
+      "totalCopies": 3,
+      "availableCopies": 2
+    },
+    {
+      "id": "T-010",
+      "name": "棘轮搬运滚轮板 6 轮, 承重 300kg",
+      "category": "搬运",
+      "location": "C-01-2",
+      "totalCopies": 2,
+      "availableCopies": 1
+    }
+  ],
+  "members": [
+    {
+      "id": "M-001",
+      "name": "北岸社区志愿队",
+      "tier": "团体"
+    },
+    {
+      "id": "M-002",
+      "name": "青禾物业维修组",
+      "tier": "团体"
+    },
+    {
+      "id": "M-003",
+      "name": "石桥小学后勤组",
+      "tier": "团体"
+    },
+    {
+      "id": "M-004",
+      "name": "柳湾创客空间",
+      "tier": "团体"
+    },
+    {
+      "id": "M-005",
+      "name": "城南书屋工坊",
+      "tier": "个人"
+    },
+    {
+      "id": "M-006",
+      "name": "宋清和",
+      "tier": "个人"
+    },
+    {
+      "id": "M-007",
+      "name": "钱守拙",
+      "tier": "个人"
+    },
+    {
+      "id": "M-008",
+      "name": "陆望舒",
+      "tier": "个人"
+    },
+    {
+      "id": "M-009",
+      "name": "杨开济",
+      "tier": "个人"
+    },
+    {
+      "id": "M-010",
+      "name": "周砚秋",
+      "tier": "个人"
+    },
+    {
+      "id": "M-011",
+      "name": "南塘路便民点",
+      "tier": "团体"
+    },
+    {
+      "id": "M-012",
+      "name": "白榆花园业委会",
+      "tier": "团体"
+    },
+    {
+      "id": "M-013",
+      "name": "韩行简",
+      "tier": "个人"
+    },
+    {
+      "id": "M-014",
+      "name": "习景明",
+      "tier": "个人"
+    },
+    {
+      "id": "M-015",
+      "name": "东渡老年活动室",
+      "tier": "团体"
+    },
+    {
+      "id": "M-016",
+      "name": "蒋一鸣",
+      "tier": "个人"
+    }
+  ],
+  "loans": [
+    {
+      "loanNo": "L-2026-0001",
+      "toolId": "T-002",
+      "memberId": "M-005",
+      "checkedOutOn": "2026-09-25",
+      "dueOn": "2026-09-27",
+      "returnedOn": "2026-09-27",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-25T09:07:00Z"
+    },
+    {
+      "loanNo": "L-2026-0002",
+      "toolId": "T-003",
+      "memberId": "M-008",
+      "checkedOutOn": "2026-09-25",
+      "dueOn": "2026-09-28",
+      "returnedOn": "2026-09-28",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-25T10:14:00Z"
+    },
+    {
+      "loanNo": "L-2026-0003",
+      "toolId": "T-004",
+      "memberId": "M-011",
+      "checkedOutOn": "2026-09-25",
+      "dueOn": "2026-09-30",
+      "returnedOn": "2026-09-29",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-25T11:21:00Z"
+    },
+    {
+      "loanNo": "L-2026-0004",
+      "toolId": "T-005",
+      "memberId": "M-014",
+      "checkedOutOn": "2026-09-25",
+      "dueOn": "2026-10-02",
+      "returnedOn": "2026-09-30",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-25T12:28:00Z"
+    },
+    {
+      "loanNo": "L-2026-0005",
+      "toolId": "T-006",
+      "memberId": "M-001",
+      "checkedOutOn": "2026-09-26",
+      "dueOn": "2026-10-10",
+      "returnedOn": "2026-10-02",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-26T13:35:00Z"
+    },
+    {
+      "loanNo": "L-2026-0006",
+      "toolId": "T-007",
+      "memberId": "M-004",
+      "checkedOutOn": "2026-09-26",
+      "dueOn": "2026-10-24",
+      "returnedOn": "2026-10-03",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-26T14:42:00Z"
+    },
+    {
+      "loanNo": "L-2026-0007",
+      "toolId": "T-008",
+      "memberId": "M-007",
+      "checkedOutOn": "2026-09-26",
+      "dueOn": "2026-09-27",
+      "returnedOn": "2026-09-27",
+      "status": "returned",
+      "note": "托管用; 附件齐全 \"已点验\"",
+      "createdAt": "2026-09-26T15:49:00Z"
+    },
+    {
+      "loanNo": "L-2026-0008",
+      "toolId": "T-009",
+      "memberId": "M-010",
+      "checkedOutOn": "2026-09-26",
+      "dueOn": "2026-09-28",
+      "returnedOn": "2026-09-27",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-26T16:56:00Z"
+    },
+    {
+      "loanNo": "L-2026-0009",
+      "toolId": "T-010",
+      "memberId": "M-013",
+      "checkedOutOn": "2026-09-27",
+      "dueOn": "2026-09-30",
+      "returnedOn": "2026-09-28",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-27T17:03:00Z"
+    },
+    {
+      "loanNo": "L-2026-0010",
+      "toolId": "T-001",
+      "memberId": "M-016",
+      "checkedOutOn": "2026-09-27",
+      "dueOn": "2026-10-02",
+      "returnedOn": "2026-09-28",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-27T08:10:00Z"
+    },
+    {
+      "loanNo": "L-2026-0011",
+      "toolId": "T-002",
+      "memberId": "M-003",
+      "checkedOutOn": "2026-09-27",
+      "dueOn": "2026-10-04",
+      "returnedOn": "2026-10-02",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-27T09:17:00Z"
+    },
+    {
+      "loanNo": "L-2026-0012",
+      "toolId": "T-003",
+      "memberId": "M-006",
+      "checkedOutOn": "2026-09-27",
+      "dueOn": "2026-10-11",
+      "returnedOn": "2026-10-10",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-27T10:24:00Z"
+    },
+    {
+      "loanNo": "L-2026-0013",
+      "toolId": "T-004",
+      "memberId": "M-009",
+      "checkedOutOn": "2026-09-28",
+      "dueOn": "2026-10-26",
+      "returnedOn": "2026-10-12",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-28T11:31:00Z"
+    },
+    {
+      "loanNo": "L-2026-0014",
+      "toolId": "T-005",
+      "memberId": "M-012",
+      "checkedOutOn": "2026-09-28",
+      "dueOn": "2026-09-29",
+      "returnedOn": "2026-09-29",
+      "status": "returned",
+      "note": "托管用; 附件齐全 \"已点验\"",
+      "createdAt": "2026-09-28T12:38:00Z"
+    },
+    {
+      "loanNo": "L-2026-0015",
+      "toolId": "T-006",
+      "memberId": "M-015",
+      "checkedOutOn": "2026-09-28",
+      "dueOn": "2026-09-30",
+      "returnedOn": "2026-09-30",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-28T13:45:00Z"
+    },
+    {
+      "loanNo": "L-2026-0016",
+      "toolId": "T-007",
+      "memberId": "M-002",
+      "checkedOutOn": "2026-09-28",
+      "dueOn": "2026-10-01",
+      "returnedOn": "2026-09-30",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-28T14:52:00Z"
+    },
+    {
+      "loanNo": "L-2026-0017",
+      "toolId": "T-008",
+      "memberId": "M-005",
+      "checkedOutOn": "2026-09-29",
+      "dueOn": "2026-10-04",
+      "returnedOn": "2026-10-02",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-29T15:59:00Z"
+    },
+    {
+      "loanNo": "L-2026-0018",
+      "toolId": "T-009",
+      "memberId": "M-008",
+      "checkedOutOn": "2026-09-29",
+      "dueOn": "2026-10-06",
+      "returnedOn": "2026-10-04",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-29T16:06:00Z"
+    },
+    {
+      "loanNo": "L-2026-0019",
+      "toolId": "T-010",
+      "memberId": "M-011",
+      "checkedOutOn": "2026-09-29",
+      "dueOn": "2026-10-13",
+      "returnedOn": "2026-10-05",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-29T17:13:00Z"
+    },
+    {
+      "loanNo": "L-2026-0020",
+      "toolId": "T-001",
+      "memberId": "M-014",
+      "checkedOutOn": "2026-09-29",
+      "dueOn": "2026-10-27",
+      "returnedOn": "2026-10-20",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-09-29T08:20:00Z"
+    },
+    {
+      "loanNo": "L-2026-0021",
+      "toolId": "T-002",
+      "memberId": "M-001",
+      "checkedOutOn": "2026-09-30",
+      "dueOn": "2026-10-01",
+      "returnedOn": null,
+      "status": "on_loan",
+      "note": "托管用; 附件齐全 \"已点验\"",
+      "createdAt": "2026-09-30T09:27:00Z"
+    },
+    {
+      "loanNo": "L-2026-0022",
+      "toolId": "T-003",
+      "memberId": "M-004",
+      "checkedOutOn": "2026-09-30",
+      "dueOn": "2026-10-02",
+      "returnedOn": null,
+      "status": "on_loan",
+      "note": "",
+      "createdAt": "2026-09-30T10:34:00Z"
+    },
+    {
+      "loanNo": "L-2026-0023",
+      "toolId": "T-004",
+      "memberId": "M-007",
+      "checkedOutOn": "2026-09-30",
+      "dueOn": "2026-10-03",
+      "returnedOn": null,
+      "status": "on_loan",
+      "note": "",
+      "createdAt": "2026-09-30T11:41:00Z"
+    },
+    {
+      "loanNo": "L-2026-0024",
+      "toolId": "T-005",
+      "memberId": "M-010",
+      "checkedOutOn": "2026-09-30",
+      "dueOn": "2026-10-05",
+      "returnedOn": null,
+      "status": "on_loan",
+      "note": "",
+      "createdAt": "2026-09-30T12:48:00Z"
+    },
+    {
+      "loanNo": "L-2026-0025",
+      "toolId": "T-006",
+      "memberId": "M-013",
+      "checkedOutOn": "2026-10-01",
+      "dueOn": "2026-10-08",
+      "returnedOn": "2026-10-06",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-10-01T13:55:00Z"
+    },
+    {
+      "loanNo": "L-2026-0026",
+      "toolId": "T-007",
+      "memberId": "M-016",
+      "checkedOutOn": "2026-10-01",
+      "dueOn": "2026-10-15",
+      "returnedOn": null,
+      "status": "on_loan",
+      "note": "",
+      "createdAt": "2026-10-01T14:02:00Z"
+    },
+    {
+      "loanNo": "L-2026-0027",
+      "toolId": "T-008",
+      "memberId": "M-003",
+      "checkedOutOn": "2026-10-01",
+      "dueOn": "2026-10-29",
+      "returnedOn": null,
+      "status": "on_loan",
+      "note": "",
+      "createdAt": "2026-10-01T15:09:00Z"
+    },
+    {
+      "loanNo": "L-2026-0028",
+      "toolId": "T-009",
+      "memberId": "M-006",
+      "checkedOutOn": "2026-10-01",
+      "dueOn": "2026-10-02",
+      "returnedOn": null,
+      "status": "on_loan",
+      "note": "托管用; 附件齐全 \"已点验\"",
+      "createdAt": "2026-10-01T16:16:00Z"
+    },
+    {
+      "loanNo": "L-2026-0029",
+      "toolId": "T-010",
+      "memberId": "M-009",
+      "checkedOutOn": "2026-10-02",
+      "dueOn": "2026-10-04",
+      "returnedOn": null,
+      "status": "on_loan",
+      "note": "",
+      "createdAt": "2026-10-02T17:23:00Z"
+    },
+    {
+      "loanNo": "L-2026-0030",
+      "toolId": "T-001",
+      "memberId": "M-012",
+      "checkedOutOn": "2026-10-02",
+      "dueOn": "2026-10-05",
+      "returnedOn": "2026-10-03",
+      "status": "returned",
+      "note": "",
+      "createdAt": "2026-10-02T08:30:00Z"
+    },
+    {
+      "loanNo": "L-2026-0031",
+      "toolId": "T-002",
+      "memberId": "M-015",
+      "checkedOutOn": "2026-10-02",
+      "dueOn": "2026-10-07",
+      "returnedOn": null,
+      "status": "on_loan",
+      "note": "",
+      "createdAt": "2026-10-02T09:37:00Z"
+    },
+    {
+      "loanNo": "L-2026-0032",
+      "toolId": "T-003",
+      "memberId": "M-002",
+      "checkedOutOn": "2026-10-02",
+      "dueOn": "2026-10-09",
+      "returnedOn": null,
+      "status": "on_loan",
+      "note": "",
+      "createdAt": "2026-10-02T10:44:00Z"
+    },
+    {
+      "loanNo": "L-2026-0033",
+      "toolId": "T-004",
+      "memberId": "M-005",
+      "checkedOutOn": "2026-10-03",
+      "dueOn": "2026-10-17",
+      "returnedOn": null,
+      "status": "on_loan",
+      "note": "",
+      "createdAt": "2026-10-03T11:51:00Z"
+    },
+    {
+      "loanNo": "L-2026-0034",
+      "toolId": "T-005",
+      "memberId": "M-008",
+      "checkedOutOn": "2026-10-03",
+      "dueOn": "2026-10-31",
+      "returnedOn": null,
+      "status": "on_loan",
+      "note": "",
+      "createdAt": "2026-10-03T12:58:00Z"
+    },
+    {
+      "loanNo": "L-2026-0035",
+      "toolId": "T-006",
+      "memberId": "M-011",
+      "checkedOutOn": "2026-10-03",
+      "dueOn": "2026-10-04",
+      "returnedOn": "2026-10-04",
+      "status": "returned",
+      "note": "托管用; 附件齐全 \"已点验\"",
+      "createdAt": "2026-10-03T13:05:00Z"
+    },
+    {
+      "loanNo": "L-2026-0036",
+      "toolId": "T-007",
+      "memberId": "M-014",
+      "checkedOutOn": "2026-10-03",
+      "dueOn": "2026-10-05",
+      "returnedOn": null,
+      "status": "on_loan",
+      "note": "",
+      "createdAt": "2026-10-03T14:12:00Z"
+    }
+  ]
+}

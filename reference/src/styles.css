@@ -1,0 +1,17 @@
+:root { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; color: #1f2a24; background: #f4f1e8; }
+body { margin: 0; }
+main { max-width: 1200px; margin: 0 auto; padding: 24px; }
+h1 { font-size: 24px; margin: 0 0 4px; }
+.sub { color: #5c6b62; margin: 0 0 20px; }
+.panel { background: #fffdf7; border: 1px solid #c9c2ae; border-radius: 6px; padding: 16px; margin-bottom: 16px; }
+.filters { display: flex; gap: 12px; align-items: end; flex-wrap: wrap; }
+.field { display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
+input, select, button { font: inherit; padding: 4px 8px; }
+button { cursor: pointer; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { border-bottom: 1px solid #ddd5c0; padding: 4px 6px; text-align: left; }
+.err { color: #a22; font-size: 12px; min-height: 16px; }
+.pill { background: #e8f0e8; border-radius: 10px; padding: 1px 8px; font-size: 12px; }
+.pill.returned { background: #ececec; }
+.pager { display: flex; gap: 8px; align-items: center; margin-top: 8px; }
+.bar { margin: 8px 0; }

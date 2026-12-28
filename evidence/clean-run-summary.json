@@ -1,0 +1,14 @@
+{
+  "head": "ad3d0e5459e0c7088230e602b858578923c44650",
+  "steps": [
+    "npm ci reference EXIT=0",
+    "typecheck reference EXIT=0",
+    "build reference EXIT=0",
+    "db:reset reference EXIT=0",
+    "test:existing reference EXIT=0",
+    "npm ci verifier EXIT=0",
+    "verifier run reference EXIT=0 total=56 passed=56"
+  ],
+  "note": "clean clone from github.com/liaoyuqing/clawhunt-19428-ratchet-lending-desk",
+  "file": "evidence/clean-run.log"
+}

@@ -1,0 +1,167 @@
+{
+  "suite": "ratchet-19428-package-manifest",
+  "root": ".",
+  "generatedAt": "2026-12-28T17:13:25.299Z",
+  "entries": [
+    {
+      "path": "TASK.md",
+      "bytes": 7207,
+      "sha256": "ac38322725c5bc4ae2851f8734df086024d1aa381e01f1ecf1953658e62e1296"
+    },
+    {
+      "path": "rubric.md",
+      "bytes": 1629,
+      "sha256": "7683c28da5d572c7af482409aca365e5ed9187cc6070ad208b06987253dd14f9"
+    },
+    {
+      "path": "BUGS/01-due-date-drift.md",
+      "bytes": 1142,
+      "sha256": "c1730c198f30be7cbce5ed239954915129d3f1621b2cf6353bc9cc921820d1d6"
+    },
+    {
+      "path": "BUGS/02-return-miscount.md",
+      "bytes": 962,
+      "sha256": "ee752ed2f6a36c7f481d0b8b8eebe321754797f961c3db44518f37400a5f652b"
+    },
+    {
+      "path": "BUGS/03-last-copy-oversell.md",
+      "bytes": 871,
+      "sha256": "f568b7f5f9fb0a9a6cc16c0d29819edf2b6b64cf0c7ff6b59cf47bc8a3ad744b"
+    },
+    {
+      "path": "BUGS/04-filter-stale-export-page.md",
+      "bytes": 1158,
+      "sha256": "7d5f8711769343befc5b73e429ae2f88742f15133f8a0f4ebfa463fbf7771742"
+    },
+    {
+      "path": "workspace/package.json",
+      "bytes": 661,
+      "sha256": "8e54210d24b9cd36517ba4cae1fb23db365bbb78dc530dc97fd93bd33270a408"
+    },
+    {
+      "path": "workspace/package-lock.json",
+      "bytes": 91098,
+      "sha256": "8276d398e6ef7bff88168961f635eda953eea7b1d4a98ce958eb646d52bd8873"
+    },
+    {
+      "path": "workspace/data/seed.json",
+      "bytes": 13760,
+      "sha256": "cc89e77b18765b63922cc513af97553dde798c0c8ac7ce2347b3801910c33b6d"
+    },
+    {
+      "path": "reference/package.json",
+      "bytes": 661,
+      "sha256": "8e54210d24b9cd36517ba4cae1fb23db365bbb78dc530dc97fd93bd33270a408"
+    },
+    {
+      "path": "reference/package-lock.json",
+      "bytes": 91098,
+      "sha256": "8276d398e6ef7bff88168961f635eda953eea7b1d4a98ce958eb646d52bd8873"
+    },
+    {
+      "path": "reference/data/seed.json",
+      "bytes": 13760,
+      "sha256": "cc89e77b18765b63922cc513af97553dde798c0c8ac7ce2347b3801910c33b6d"
+    },
+    {
+      "path": "verifier/run.mjs",
+      "bytes": 24990,
+      "sha256": "b16e1b639baebc45149bc7379f7adcb519fc83668a873aa559de59df5764bfe0"
+    },
+    {
+      "path": "verifier/lib/harness.mjs",
+      "bytes": 3230,
+      "sha256": "6010cd75bd0ebacf051fadadaa7b91e3c9dcdff9beacb3580183336d36efe129"
+    },
+    {
+      "path": "verifier/lib/checker.mjs",
+      "bytes": 442,
+      "sha256": "79233da30c4705621edc1388c70afe385c19e2bee21030fea41e6fb290708a91"
+    },
+    {
+      "path": "verifier/README.md",
+      "bytes": 1663,
+      "sha256": "f4bb1ec946a13f3689d796378cc0972f7175c2f1a50d7e38460c6e592c03a983"
+    },
+    {
+      "path": "variants/alt/package.json",
+      "bytes": 601,
+      "sha256": "841d4aa85b74c28cb80d2a6a9d4ccf7303cb86d5537ca3f149f38c602af17061"
+    },
+    {
+      "path": "controls/01-frontend-date-only/CONTROL.md",
+      "bytes": 234,
+      "sha256": "9c374a1d07dc3432f853db34ffb51acc232f22fea6acdc6f77d832f0e3c2e695"
+    },
+    {
+      "path": "controls/02-serial-ok-concurrency/CONTROL.md",
+      "bytes": 186,
+      "sha256": "4a6be3edf6e32df4497d680cee3363a4e81dc4c52e76fe90828172c1a49b3e7d"
+    },
+    {
+      "path": "controls/03-single-return-only/CONTROL.md",
+      "bytes": 206,
+      "sha256": "d778f7d92a7ed402ab4289167c7234dff61633cc57e00044c84ccb06ab355d2e"
+    },
+    {
+      "path": "controls/04-seed-hardcoded/CONTROL.md",
+      "bytes": 224,
+      "sha256": "ee129c217d5892ba062fb9e19e090c0e65841c29390d255027b677022c31d5de"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "bytes": 1244,
+      "sha256": "4d91fd936d20b759a45b4b1e138fbc43fbbcb3128315087822ace48cf6b34736"
+    },
+    {
+      "path": "PROVENANCE.csv",
+      "bytes": 29668,
+      "sha256": "a6953d131fb88d0c3de12b0dcc92677ce5cd52a3ba7e4101dd13c200e39b0183"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1482,
+      "sha256": "d1e12670d1ccd240ba74cb872a79e51f66dcf9772041bea994eb9b7163f00570"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 771,
+      "sha256": "439d4ff18fbb5b3fe574ea7043cac0f662084727291ce667207fdb8e140e5a67"
+    },
+    {
+      "path": "evidence/verify-reference.json",
+      "bytes": 7420,
+      "sha256": "bd00a5907e4befe6ff6df6db7aaff94dcd3ad1dffbdee687fced5963bbcdd3dc"
+    },
+    {
+      "path": "evidence/verify-alt.json",
+      "bytes": 7422,
+      "sha256": "ab54349302cc37eb5fc8b91a6799baceed6a8c6ce6596a148ddb603f5142c4cd"
+    },
+    {
+      "path": "evidence/verify-workspace-baseline.json",
+      "bytes": 11686,
+      "sha256": "0029c81bdaeca9e76ae4dabe6cc7e08a6cc758aee224aa4b3b74fb9825f656d7"
+    },
+    {
+      "path": "docs/wireframe-ratchet-counter.svg",
+      "bytes": 1579,
+      "sha256": "c55428f9407c26f0e8d10d7250d29641124072684711ee9ae6b1db5ed085d63f"
+    }
+  ],
+  "seed": {
+    "file": "workspace/data/seed.json",
+    "sha256": "cc89e77b18765b63922cc513af97553dde798c0c8ac7ce2347b3801910c33b6d",
+    "digest": "e40135b5d57a82b7a50597c2beb91e8cdbb6b8ecc8e5a10941a0fef4b4cf6630",
+    "tools": 10,
+    "members": 16,
+    "loans": 36,
+    "referenceSeedSha256": "cc89e77b18765b63922cc513af97553dde798c0c8ac7ce2347b3801910c33b6d"
+  },
+  "checks": {
+    "missing": 0,
+    "seedSame": true,
+    "seedDigest": "e40135b5d57a82b7a50597c2beb91e8cdbb6b8ecc8e5a10941a0fef4b4cf6630"
+  },
+  "ok": true
+}

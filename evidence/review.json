@@ -1,0 +1,75 @@
+{
+  "reviewKind": "independent-static-review",
+  "reviewer": "delivery-19428/delivery-19428-reviewer（独立复核子代理）",
+  "report": "review/independent-review.md",
+  "date": "2026-12-29",
+  "claimsDynamic": false,
+  "conclusion": "有条件通过（仅静态）",
+  "note": "复核未运行 npm/node/测试/服务/浏览器，不构成动态实跑签核",
+  "staticFindings": {
+    "total": 12,
+    "ids": [
+      "V-01",
+      "V-02",
+      "V-03",
+      "V-04",
+      "V-05",
+      "V-06",
+      "V-07",
+      "V-08",
+      "V-09",
+      "V-10",
+      "V-11",
+      "V-12"
+    ]
+  },
+  "dynamicEvidence": {
+    "reference": {
+      "report": "evidence/verify-reference.json",
+      "exit": 0,
+      "ok": true,
+      "total": 56,
+      "passed": 56
+    },
+    "alt": {
+      "report": "evidence/verify-alt.json",
+      "exit": 0,
+      "ok": true,
+      "total": 56,
+      "passed": 56
+    },
+    "workspace": {
+      "report": "evidence/verify-workspace-baseline.json",
+      "exit": 1,
+      "ok": false,
+      "total": 56,
+      "passed": 34
+    },
+    "controls": [
+      {
+        "report": "evidence/verify-01-frontend-date-only.json",
+        "exit": 1,
+        "passed": 53,
+        "total": 56
+      },
+      {
+        "report": "evidence/verify-02-serial-ok-concurrency.json",
+        "exit": 1,
+        "passed": 51,
+        "total": 56
+      },
+      {
+        "report": "evidence/verify-03-single-return-only.json",
+        "exit": 1,
+        "passed": 52,
+        "total": 56
+      },
+      {
+        "report": "evidence/verify-04-seed-hardcoded.json",
+        "exit": 1,
+        "passed": 34,
+        "total": 52
+      }
+    ]
+  }
+}

@@ -39,6 +39,8 @@
 - `--no-browser` 只跑 HTTP 组（A–D 45 条），正式验收不要加。
 - 退出码：0 = 全部通过；1 = 有失败；2 = 用法错误。
 
+完整性清单：`node verifier/manifest.mjs` 核对题包入口、种子与摘要，退出 0 并写 `evidence/manifest.json`。
+
 ## 基线结果（本仓库 evidence/ 的原始报告）
 
 | 候选 | 断言 | 结果 | 文件 |

@@ -98,7 +98,7 @@ docs/wireframe-ratchet-counter.svg,original-synthetic,delivery-19428 hand-writte
 evidence/SUMMARY.json,original-synthetic,delivery-19428 hand-written/generated,f66345bc86175200490e740be3f4c6c72d33cc57c08ce67e240d96bb0d7ddb8c,CC-BY-4.0,yes
 evidence/clean-run-summary.json,original-synthetic,delivery-19428 hand-written/generated,6d0d6a9abd410d6e954e79dcf48c5a0b7d032348c680f5336dec5f91f8bbd415,CC-BY-4.0,yes
 evidence/clean-run.log,original-synthetic,delivery-19428 hand-written/generated,be1e67e73ee697c67c2cb53f85e45ae266bf18fa45efb16eebabd56d9c870fa2,CC-BY-4.0,yes
-evidence/manifest.json,original-synthetic,delivery-19428 hand-written/generated,3ca3234a0771c784a564b25eb59171e0fe8336ee8c143c1b35e4b522f6cb4903,CC-BY-4.0,yes
+evidence/manifest.json,original-synthetic,delivery-19428 hand-written/generated,5941339ed426dbfc9d42d808bddfa9d2b1bb2b8da9fcea3245d1c1dd4da60cc2,CC-BY-4.0,yes
 evidence/review.json,original-synthetic,delivery-19428 hand-written/generated,6475749a24feac3c860bd4916361caa2a276c1d189efe38aef37415d07d5359e,CC-BY-4.0,yes
 evidence/seed-digest.txt,original-synthetic,delivery-19428 hand-written/generated,79d5920265a2eb9a4e47dd1e922b67be8a6378c3c93c2fffcb52df9cfd41b623,CC-BY-4.0,yes
 evidence/verify-01-frontend-date-only.json,original-synthetic,delivery-19428 hand-written/generated,88c00a7114b3cd749805c80f731d8596c8142bb52fbe9335945dd377c0d4a934,CC-BY-4.0,yes
@@ -152,7 +152,7 @@ variants/alt/src/styles.css,original-synthetic,delivery-19428 hand-written/gener
 variants/alt/src/types.ts,original-synthetic,delivery-19428 hand-written/generated,42bcdf576d45eaa1282c85afb777ac44dfde8cbc7e69944b8b14b8e26ebdafca,MIT,yes
 variants/alt/tsconfig.web.json,original-synthetic,delivery-19428 hand-written/generated,5d6d25a3d722061a2f2ab2369df6f89cabf22a4e1ce341180b71046657777f09,CC-BY-4.0,yes
 variants/alt/vite.config.ts,original-synthetic,delivery-19428 hand-written/generated,cf2c06d383f109cc1524cf23c813ab363854e1027ce8624877f0421d9373b3ca,MIT,yes
-verifier/README.md,original-synthetic,delivery-19428 hand-written/generated,f4bb1ec946a13f3689d796378cc0972f7175c2f1a50d7e38460c6e592c03a983,CC-BY-4.0,yes
+verifier/README.md,original-synthetic,delivery-19428 hand-written/generated,905c9d475e50ae19abad71ebe9d3d025584bb94b3b5306819e877a263f8a4a04,CC-BY-4.0,yes
 verifier/lib/checker.mjs,original-synthetic,delivery-19428 hand-written/generated,79233da30c4705621edc1388c70afe385c19e2bee21030fea41e6fb290708a91,MIT,yes
 verifier/lib/harness.mjs,original-synthetic,delivery-19428 hand-written/generated,6010cd75bd0ebacf051fadadaa7b91e3c9dcdff9beacb3580183336d36efe129,MIT,yes
 verifier/manifest.mjs,original-synthetic,delivery-19428 hand-written/generated,a2f6bccc02bae73c7d2263e6db372b3e17a64fc0494cd5dc8bdd543e2ce7f7ea,MIT,yes

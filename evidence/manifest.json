@@ -1,7 +1,7 @@
 {
   "suite": "ratchet-19428-package-manifest",
   "root": ".",
-  "generatedAt": "2026-12-28T17:27:51.036Z",
+  "generatedAt": "2026-12-28T17:34:12.949Z",
   "entries": [
     {
       "path": "TASK.md",
@@ -80,8 +80,8 @@
     },
     {
       "path": "verifier/README.md",
-      "bytes": 1663,
-      "sha256": "f4bb1ec946a13f3689d796378cc0972f7175c2f1a50d7e38460c6e592c03a983"
+      "bytes": 1715,
+      "sha256": "905c9d475e50ae19abad71ebe9d3d025584bb94b3b5306819e877a263f8a4a04"
     },
     {
       "path": "variants/alt/package.json",
